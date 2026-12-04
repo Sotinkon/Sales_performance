@@ -1,0 +1,61 @@
+Order ID,Ship Mode,Segment,Region,Category,Sub-Category,Sales,Quantity,Discount,Profit
+DEMO-00001,Second Class,Home Office,Central,Office Supplies,Binders,146.25,10,0.1,12.52
+DEMO-00002,Standard Class,Home Office,East,Office Supplies,Storage,78.12,1,0.1,1.79
+DEMO-00003,Standard Class,Consumer,South,Office Supplies,Binders,49.44,3,0.0,13.47
+DEMO-00004,First Class,Corporate,Central,Office Supplies,Storage,284.81,3,0.0,46.26
+DEMO-00005,Second Class,Consumer,West,Office Supplies,Storage,1807.57,12,0.0,535.46
+DEMO-00006,Second Class,Corporate,South,Office Supplies,Binders,7.33,1,0.0,2.69
+DEMO-00007,Standard Class,Consumer,Central,Office Supplies,Art,69.59,7,0.1,10.6
+DEMO-00008,Standard Class,Corporate,Central,Office Supplies,Paper,143.6,9,0.0,60.44
+DEMO-00009,First Class,Corporate,West,Furniture,Furnishings,399.3,8,0.0,86.08
+DEMO-00010,Standard Class,Corporate,East,Office Supplies,Binders,79.02,10,0.5,-13.2
+DEMO-00011,Standard Class,Consumer,East,Office Supplies,Binders,70.08,12,0.4,-3.43
+DEMO-00012,Standard Class,Home Office,South,Office Supplies,Paper,100.95,6,0.0,44.13
+DEMO-00013,Second Class,Consumer,Central,Technology,Phones,4349.2,12,0.1,476.87
+DEMO-00014,Same Day,Consumer,Central,Office Supplies,Paper,35.08,5,0.2,9.96
+DEMO-00015,Standard Class,Corporate,East,Furniture,Bookcases,4735.57,14,0.0,149.09
+DEMO-00016,First Class,Consumer,West,Office Supplies,Binders,128.36,8,0.0,38.56
+DEMO-00017,Standard Class,Home Office,East,Office Supplies,Storage,968.98,11,0.0,325.44
+DEMO-00018,Standard Class,Corporate,West,Office Supplies,Binders,161.87,13,0.0,50.73
+DEMO-00019,Second Class,Consumer,Central,Office Supplies,Binders,57.64,12,0.7,-14.06
+DEMO-00020,Standard Class,Home Office,Central,Office Supplies,Storage,1702.29,12,0.0,315.76
+DEMO-00021,Standard Class,Consumer,Central,Office Supplies,Art,117.72,8,0.0,39.42
+DEMO-00022,Standard Class,Consumer,East,Office Supplies,Binders,33.01,1,0.0,9.79
+DEMO-00023,Same Day,Consumer,South,Technology,Machines,5073.52,7,0.2,-356.29
+DEMO-00024,Standard Class,Home Office,South,Furniture,Furnishings,157.43,3,0.0,30.42
+DEMO-00025,First Class,Consumer,Central,Furniture,Furnishings,1077.06,13,0.0,286.3
+DEMO-00026,First Class,Consumer,West,Furniture,Bookcases,1166.08,4,0.0,57.03
+DEMO-00027,Standard Class,Consumer,East,Office Supplies,Paper,72.15,4,0.1,25.25
+DEMO-00028,Second Class,Home Office,West,Office Supplies,Paper,54.08,4,0.0,25.15
+DEMO-00029,Standard Class,Home Office,West,Furniture,Bookcases,2303.02,9,0.0,280.95
+DEMO-00030,Standard Class,Corporate,Central,Office Supplies,Storage,169.22,8,0.7,-79.06
+DEMO-00031,First Class,Home Office,Central,Furniture,Tables,3800.57,14,0.4,-1112.66
+DEMO-00032,First Class,Home Office,South,Office Supplies,Binders,71.5,6,0.0,20.13
+DEMO-00033,Standard Class,Consumer,East,Office Supplies,Binders,85.21,4,0.1,22.68
+DEMO-00034,Standard Class,Consumer,East,Office Supplies,Art,11.23,1,0.0,2.13
+DEMO-00035,Second Class,Corporate,East,Office Supplies,Paper,22.6,1,0.0,8.58
+DEMO-00036,First Class,Corporate,West,Office Supplies,Paper,117.05,6,0.0,32.84
+DEMO-00037,Second Class,Consumer,West,Office Supplies,Paper,368.79,13,0.0,114.43
+DEMO-00038,Standard Class,Consumer,East,Furniture,Furnishings,464.92,8,0.0,149.63
+DEMO-00039,Standard Class,Corporate,West,Furniture,Chairs,1349.77,13,0.0,288.46
+DEMO-00040,Standard Class,Consumer,Central,Technology,Phones,429.81,2,0.0,76.0
+DEMO-00041,Second Class,Home Office,East,Technology,Machines,796.22,2,0.0,23.77
+DEMO-00042,First Class,Consumer,Central,Office Supplies,Paper,120.11,12,0.2,5.06
+DEMO-00043,Standard Class,Consumer,Central,Office Supplies,Storage,305.48,2,0.0,45.02
+DEMO-00044,Standard Class,Home Office,West,Technology,Machines,749.99,1,0.0,198.92
+DEMO-00045,Standard Class,Consumer,Central,Office Supplies,Paper,49.33,6,0.3,7.7
+DEMO-00046,Second Class,Consumer,Central,Office Supplies,Art,109.4,13,0.0,29.15
+DEMO-00047,First Class,Corporate,East,Office Supplies,Binders,163.87,10,0.1,38.99
+DEMO-00048,Standard Class,Home Office,West,Office Supplies,Storage,117.58,2,0.0,10.15
+DEMO-00049,Standard Class,Consumer,Central,Furniture,Bookcases,2371.95,12,0.0,194.88
+DEMO-00050,Standard Class,Consumer,West,Technology,Machines,8030.8,12,0.0,1011.63
+DEMO-00051,Standard Class,Corporate,West,Office Supplies,Art,194.19,12,0.1,39.78
+DEMO-00052,First Class,Home Office,West,Furniture,Tables,5147.86,13,0.0,450.17
+DEMO-00053,Standard Class,Consumer,Central,Office Supplies,Art,17.22,4,0.2,2.42
+DEMO-00054,Standard Class,Consumer,Central,Office Supplies,Paper,186.88,14,0.2,48.61
+DEMO-00055,First Class,Consumer,Central,Furniture,Bookcases,1025.53,5,0.2,-124.4
+DEMO-00056,Standard Class,Consumer,Central,Technology,Accessories,970.94,12,0.0,343.59
+DEMO-00057,Standard Class,Consumer,East,Office Supplies,Art,190.15,9,0.0,75.63
+DEMO-00058,Standard Class,Corporate,East,Office Supplies,Paper,80.14,11,0.0,27.39
+DEMO-00059,Standard Class,Consumer,West,Office Supplies,Paper,109.77,9,0.0,38.06
+DEMO-00060,Standard Class,Consumer,West,Office Supplies,Binders,159.38,9,0.2,31.9
